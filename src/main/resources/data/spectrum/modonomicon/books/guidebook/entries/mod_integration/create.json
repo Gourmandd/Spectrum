@@ -66,6 +66,78 @@
       "recipe_id": "spectrum:mod_integration/create/crystallarieum/zinc"
     },
     {
+      "type": "spectrum:collection",
+      "title": "book.spectrum.guidebook.mod_integration.create.pure_brass.title",
+      "items": [
+        {
+          "id": "spectrum:small_brass_bud"
+        },
+        {
+          "id": "spectrum:large_brass_bud"
+        },
+        {
+          "id": "spectrum:brass_cluster"
+        },
+        {
+          "id": "spectrum:pure_brass_block"
+        },
+        {
+          "id": "spectrum:pure_brass"
+        }
+      ],
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:unlocks/blocks/crystallarieum"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.create.pure_brass.text"
+    },
+    {
+      "type": "spectrum:crystallarieum_growing",
+      "title": "book.spectrum.guidebook.mod_integration.create.pure_brass_growing.title",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:unlocks/blocks/crystallarieum"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.create.pure_brass_growing.text",
+      "recipe_id": "spectrum:mod_integration/create/crystallarieum/brass"
+    },
+    {
+      "type": "spectrum:collection",
+      "title": "book.spectrum.guidebook.mod_integration.create.pure_rose_quartz.title",
+      "items": [
+        {
+          "id": "spectrum:small_rose_quartz_bud"
+        },
+        {
+          "id": "spectrum:large_rose_quartz_bud"
+        },
+        {
+          "id": "spectrum:rose_quartz_cluster"
+        },
+        {
+          "id": "spectrum:pure_rose_quartz_block"
+        },
+        {
+          "id": "spectrum:pure_rose_quartz"
+        }
+      ],
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:unlocks/blocks/crystallarieum"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.create.pure_rose_quartz.text"
+    },
+    {
+      "type": "spectrum:crystallarieum_growing",
+      "title": "book.spectrum.guidebook.mod_integration.create.pure_rose_quartz_growing.title",
+      "condition": {
+        "type": "modonomicon:advancement",
+        "advancement_id": "spectrum:unlocks/blocks/crystallarieum"
+      },
+      "text": "book.spectrum.guidebook.mod_integration.create.pure_rose_quartz_growing.text",
+      "recipe_id": "spectrum:mod_integration/create/crystallarieum/rose_quartz"
+    },
+    {
       "type": "spectrum:fusion_shrine_crafting",
       "title": "book.spectrum.guidebook.mod_integration.create.pure_brass_fusion.title",
       "recipe_id": "spectrum:mod_integration/create/fusion_shrine/pure_brass_ingot",

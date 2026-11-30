@@ -27,14 +27,26 @@ import static de.dafuqs.spectrum.registries.SpectrumBlocks.*;
 import static de.dafuqs.spectrum.registries.SpectrumItems.*;
 
 public class CreateCompat extends SpectrumIntegrationPacks.ModIntegrationPack {
-	
-	public static DeferredItem<Item> PURE_ZINC = SpectrumItems.register("pure_zinc", () -> new Item(IS.of()));
-	public static DeferredBlock<SpectrumClusterBlock> SMALL_ZINC_BUD = SpectrumBlocks.register(cluster(blockWithItem("small_zinc_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.of().pushReaction(PushReaction.DESTROY).destroyTime(1.0f).mapColor(Blocks.LIGHT_GRAY_CONCRETE.defaultMapColor()).requiresCorrectToolForDrops().noOcclusion(), SpectrumClusterBlock.GrowthStage.SMALL)), ModelTemplates.CROSS));
-	public static DeferredBlock<SpectrumClusterBlock> LARGE_ZINC_BUD = SpectrumBlocks.register(cluster(blockWithItem("large_zinc_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ZINC_BUD.get()), SpectrumClusterBlock.GrowthStage.LARGE)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
-	public static DeferredBlock<SpectrumClusterBlock> ZINC_CLUSTER = SpectrumBlocks.register(cluster(blockWithItem("zinc_cluster", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ZINC_BUD.get()), SpectrumClusterBlock.GrowthStage.CLUSTER)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
-	public static DeferredBlock<Block> PURE_ZINC_BLOCK = SpectrumBlocks.register(simple(blockWithItem("pure_zinc_block", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)))));
-	
-	@Override
+
+    public static DeferredItem<Item> PURE_BRASS = SpectrumItems.register("pure_brass", () -> new Item(IS.of()));
+    public static DeferredBlock<SpectrumClusterBlock> SMALL_BRASS_BUD = SpectrumBlocks.register(cluster(blockWithItem("small_brass_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.of().pushReaction(PushReaction.DESTROY).destroyTime(1.0f).mapColor(Blocks.ORANGE_CONCRETE.defaultMapColor()).requiresCorrectToolForDrops().noOcclusion(), SpectrumClusterBlock.GrowthStage.SMALL)), ModelTemplates.CROSS));
+    public static DeferredBlock<SpectrumClusterBlock> LARGE_BRASS_BUD = SpectrumBlocks.register(cluster(blockWithItem("large_brass_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_BRASS_BUD.get()), SpectrumClusterBlock.GrowthStage.LARGE)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<SpectrumClusterBlock> BRASS_CLUSTER = SpectrumBlocks.register(cluster(blockWithItem("brass_cluster", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_BRASS_BUD.get()), SpectrumClusterBlock.GrowthStage.CLUSTER)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<Block> PURE_BRASS_BLOCK = SpectrumBlocks.register(simple(blockWithItem("pure_brass_block", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.GOLD_BLOCK)))));
+
+    public static DeferredItem<Item> PURE_ROSE_QUARTZ = SpectrumItems.register("pure_rose_quartz", () -> new Item(IS.of()));
+    public static DeferredBlock<SpectrumClusterBlock> SMALL_ROSE_QUARTZ_BUD = SpectrumBlocks.register(cluster(blockWithItem("small_rose_quartz_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.of().pushReaction(PushReaction.DESTROY).destroyTime(1.0f).mapColor(Blocks.RED_CONCRETE.defaultMapColor()).requiresCorrectToolForDrops().noOcclusion(), SpectrumClusterBlock.GrowthStage.SMALL)), ModelTemplates.CROSS));
+    public static DeferredBlock<SpectrumClusterBlock> LARGE_ROSE_QUARTZ_BUD = SpectrumBlocks.register(cluster(blockWithItem("large_rose_quartz_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ROSE_QUARTZ_BUD.get()), SpectrumClusterBlock.GrowthStage.LARGE)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<SpectrumClusterBlock> ROSE_QUARTZ_CLUSTER = SpectrumBlocks.register(cluster(blockWithItem("rose_quartz_cluster", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ROSE_QUARTZ_BUD.get()), SpectrumClusterBlock.GrowthStage.CLUSTER)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<Block> PURE_ROSE_QUARTZ_BLOCK = SpectrumBlocks.register(simple(blockWithItem("pure_rose_quartz_block", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.REDSTONE_BLOCK)))));
+
+    public static DeferredItem<Item> PURE_ZINC = SpectrumItems.register("pure_zinc", () -> new Item(IS.of()));
+    public static DeferredBlock<SpectrumClusterBlock> SMALL_ZINC_BUD = SpectrumBlocks.register(cluster(blockWithItem("small_zinc_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.of().pushReaction(PushReaction.DESTROY).destroyTime(1.0f).mapColor(Blocks.LIGHT_GRAY_CONCRETE.defaultMapColor()).requiresCorrectToolForDrops().noOcclusion(), SpectrumClusterBlock.GrowthStage.SMALL)), ModelTemplates.CROSS));
+    public static DeferredBlock<SpectrumClusterBlock> LARGE_ZINC_BUD = SpectrumBlocks.register(cluster(blockWithItem("large_zinc_bud", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ZINC_BUD.get()), SpectrumClusterBlock.GrowthStage.LARGE)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<SpectrumClusterBlock> ZINC_CLUSTER = SpectrumBlocks.register(cluster(blockWithItem("zinc_cluster", () -> new SpectrumClusterBlock(BlockBehaviour.Properties.ofFullCopy(SMALL_ZINC_BUD.get()), SpectrumClusterBlock.GrowthStage.CLUSTER)), SpectrumModelTemplates.CRYSTALLARIEUM_FARMABLE));
+    public static DeferredBlock<Block> PURE_ZINC_BLOCK = SpectrumBlocks.register(simple(blockWithItem("pure_zinc_block", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK)))));
+
+    @Override
 	public void register(IEventBus modBus) {
 		NeoForge.EVENT_BUS.addListener(CreateCompat::addItemsToSubTabs);
 		
@@ -47,11 +59,23 @@ public class CreateCompat extends SpectrumIntegrationPacks.ModIntegrationPack {
 		ResourceLocation subGroupId = event.subGroup().getIdentifier();
 		
 		if (subGroupId.equals(ItemGroupIDs.SUBTAB_PURE_RESOURCES)) {
-			event.getItemDisplayBuilder().accept(PURE_ZINC);
-			event.getItemDisplayBuilder().accept(SMALL_ZINC_BUD);
-			event.getItemDisplayBuilder().accept(LARGE_ZINC_BUD);
-			event.getItemDisplayBuilder().accept(ZINC_CLUSTER);
-			event.getItemDisplayBuilder().accept(PURE_ZINC_BLOCK);
+            event.getItemDisplayBuilder().accept(PURE_BRASS);
+            event.getItemDisplayBuilder().accept(SMALL_BRASS_BUD);
+            event.getItemDisplayBuilder().accept(LARGE_BRASS_BUD);
+            event.getItemDisplayBuilder().accept(BRASS_CLUSTER);
+            event.getItemDisplayBuilder().accept(PURE_BRASS_BLOCK);
+
+            event.getItemDisplayBuilder().accept(PURE_ROSE_QUARTZ);
+            event.getItemDisplayBuilder().accept(SMALL_ROSE_QUARTZ_BUD);
+            event.getItemDisplayBuilder().accept(LARGE_ROSE_QUARTZ_BUD);
+            event.getItemDisplayBuilder().accept(ROSE_QUARTZ_CLUSTER);
+            event.getItemDisplayBuilder().accept(PURE_ROSE_QUARTZ_BLOCK);
+
+            event.getItemDisplayBuilder().accept(PURE_ZINC);
+            event.getItemDisplayBuilder().accept(SMALL_ZINC_BUD);
+            event.getItemDisplayBuilder().accept(LARGE_ZINC_BUD);
+            event.getItemDisplayBuilder().accept(ZINC_CLUSTER);
+            event.getItemDisplayBuilder().accept(PURE_ZINC_BLOCK);
 		}
 	}
 	
@@ -89,9 +113,17 @@ public class CreateCompat extends SpectrumIntegrationPacks.ModIntegrationPack {
 	
 	@Override
 	public void registerClient(FMLClientSetupEvent event) {
-		ItemBlockRenderTypes.setRenderLayer(SMALL_ZINC_BUD.get(), RenderType.cutout());
-		ItemBlockRenderTypes.setRenderLayer(LARGE_ZINC_BUD.get(), RenderType.cutout());
-		ItemBlockRenderTypes.setRenderLayer(ZINC_CLUSTER.get(), RenderType.cutout());
+		ItemBlockRenderTypes.setRenderLayer(SMALL_BRASS_BUD.get(), RenderType.cutout());
+		ItemBlockRenderTypes.setRenderLayer(LARGE_BRASS_BUD.get(), RenderType.cutout());
+		ItemBlockRenderTypes.setRenderLayer(BRASS_CLUSTER.get(), RenderType.cutout());
+
+        ItemBlockRenderTypes.setRenderLayer(SMALL_ROSE_QUARTZ_BUD.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(LARGE_ROSE_QUARTZ_BUD.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ROSE_QUARTZ_CLUSTER.get(), RenderType.cutout());
+
+        ItemBlockRenderTypes.setRenderLayer(SMALL_ZINC_BUD.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(LARGE_ZINC_BUD.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ZINC_CLUSTER.get(), RenderType.cutout());
 	}
 	
 }
