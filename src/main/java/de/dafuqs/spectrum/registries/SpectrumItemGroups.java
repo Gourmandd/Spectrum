@@ -225,8 +225,18 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumBlocks.SPIRIT_INSTILLER);
 					entries.accept(SpectrumBlocks.CRYSTAL_APOTHECARY);
 					
+					// Ink Sources
 					entries.accept(SpectrumBlocks.COLOR_PICKER);
-					entries.accept(SpectrumBlocks.CINDERHEARTH);
+					entries.accept(SpectrumBlocks.VINTAGE_COLOR_PICKER); // TODO: secret unlock & recipe
+					entries.accept(SpectrumBlocks.TWILL); // TODO: unlock
+					entries.accept(SpectrumBlocks.BRIGHT_TWILL); // TODO: secret unlock & recipe
+					entries.accept(SpectrumBlocks.JADE_TWILL); // TODO: secret unlock & recipe
+					entries.accept(SpectrumBlocks.VANTACLAST); // TODO: unlock
+					entries.accept(SpectrumBlocks.DAYDREAMER); // TODO: unlock#
+					
+					// Ink Sinks
+					entries.accept(SpectrumBlocks.TINTING_STATION); // TODO: gui
+					entries.accept(SpectrumBlocks.CINDERHEARTH); // TODO: gui
 					entries.accept(SpectrumBlocks.CRYSTALLARIEUM);
 					
 					entries.accept(SpectrumBlocks.UPGRADE_SPEED);
@@ -345,6 +355,11 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumBlocks.WITHER_IDOL);
 					entries.accept(SpectrumBlocks.WITHER_SKELETON_IDOL);
 					entries.accept(SpectrumBlocks.ZOMBIE_IDOL);
+					
+					entries.accept(SpectrumItems.MUSIC_DISC_DISCOVERY);
+					entries.accept(SpectrumItems.MUSIC_DISC_CREDITS);
+					entries.accept(SpectrumItems.MUSIC_DISC_DIVINITY);
+					entries.accept(SpectrumItems.MUSIC_DISC_ALRIGHT);
 				}).build();
 		
 		new CreativeSubTab.Builder(MAIN.get(), ItemGroupIDs.SUBTAB_CUISINE, Component.translatable("itemGroup.spectrum.cuisine"))
@@ -629,6 +644,7 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumBlocks.STARDUST_BLOCK);
 					entries.accept(SpectrumItems.STAR_FRAGMENT);
 					entries.accept(SpectrumBlocks.RADIATING_ENDER);
+					entries.accept(SpectrumItems.PRISM_SCALE);
 					
 					entries.accept(SpectrumItems.WHITE_PIGMENT);
 					entries.accept(SpectrumItems.ORANGE_PIGMENT);
@@ -675,8 +691,6 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumItems.LIQUID_CRYSTAL_BUCKET);
 					entries.accept(SpectrumItems.MIDNIGHT_SOLUTION_BUCKET);
 					entries.accept(SpectrumItems.DRAGONROT_BUCKET);
-					
-					//entries.accept(SpectrumItems.SILVER_SCALE); // TODO: readd when they got textures & uses
 				}).build();
 		
 		new CreativeSubTab.Builder(MAIN.get(), ItemGroupIDs.SUBTAB_PURE_RESOURCES, Component.translatable("itemGroup.spectrum.pure_resources"))
@@ -1316,9 +1330,6 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumItems.VELVET_ASTROLOGER_BANNER_PATTERN);
 					entries.accept(SpectrumItems.POISONBLOOM_BANNER_PATTERN);
 					entries.accept(SpectrumItems.DEEP_LIGHT_BANNER_PATTERN);
-					entries.accept(SpectrumItems.MUSIC_DISC_DISCOVERY);
-					entries.accept(SpectrumItems.MUSIC_DISC_CREDITS);
-					entries.accept(SpectrumItems.MUSIC_DISC_DIVINITY);
 				}).build();
 		
 		new CreativeSubTab.Builder(MAIN.get(), ItemGroupIDs.SUBTAB_COLORED_WOOD, Component.translatable("itemGroup.spectrum.colored_wood"))
@@ -1689,7 +1700,7 @@ public class SpectrumItemGroups {
 				.styled(ItemGroupIDs.STYLE)
 				.entries((displayContext, entries) -> {
 					entries.accept(SpectrumItems.INK_FLASK);
-					for (InkColor color : InkColors.all()) {
+					for (InkColor color : InkColors.ordered()) {
 						entries.accept(SpectrumItems.INK_FLASK.get().getFullStack(color));
 					}
 					entries.accept(SpectrumItems.INK_ASSORTMENT);
@@ -1759,17 +1770,6 @@ public class SpectrumItemGroups {
 					entries.accept(SpectrumBlocks.PRESERVATION_CHEST);
 					
 					entries.accept(SpectrumItems.DIVINATION_HEART);
-					
-					// TODO: add model, guidebook entries & finish impl
-					entries.accept(SpectrumBlocks.TINTING_STATION);
-					entries.accept(SpectrumBlocks.DAYDREAMER);
-					entries.accept(SpectrumBlocks.TWILL);
-					entries.accept(SpectrumBlocks.VANTACLAST);
-					
-					// TODO: add secret unlocks & recipes
-					entries.accept(SpectrumBlocks.BRIGHT_TWILL);
-					entries.accept(SpectrumBlocks.JADE_TWILL);
-					entries.accept(SpectrumBlocks.VINTAGE_COLOR_PICKER);
 				}).build();
 	}
 	

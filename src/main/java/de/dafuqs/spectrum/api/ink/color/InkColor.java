@@ -103,11 +103,19 @@ public class InkColor {
 	}
 	
 	public MutableComponent getColoredInkName() {
-		return Component.translatable("ink.suffix", getName()).setStyle(Style.EMPTY.withColor(textColor));
+		return Component.translatable("ink.spectrum.suffix", getName()).setStyle(Style.EMPTY.withColor(textColor));
 	}
 	
 	public Vector3f getColorVec() {
 		return this.colorVec;
+	}
+	
+	public Vector3f getColorVec(float tintStrength) {
+		return new Vector3f(
+				1.0F + (colorVec.x - 1.0F) * tintStrength,
+				1.0F + (colorVec.y - 1.0F) * tintStrength,
+				1.0F + (colorVec.z - 1.0F) * tintStrength
+		);
 	}
 	
 	@Deprecated(forRemoval = true)

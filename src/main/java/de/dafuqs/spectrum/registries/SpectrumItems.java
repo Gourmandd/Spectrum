@@ -331,7 +331,7 @@ public class SpectrumItems {
 	public static final DeferredItem<Item> SALTED_JARAMEL_TART = register("salted_jaramel_tart", () -> new Item(IS.of().food(SpectrumFoodComponents.SALTED_JARAMEL_TART)));
 	public static final DeferredItem<Item> ASHEN_TART = register("ashen_tart", () -> new Item(IS.of().food(SpectrumFoodComponents.ASHEN_TART)));
 	public static final DeferredItem<Item> WEEPING_TART = register("weeping_tart", () -> new Item(IS.of().food(SpectrumFoodComponents.WEEPING_TART)));
-	public static final DeferredItem<Item> WHISPY_TART = register("whispy_tart", () -> new Item(IS.of().food(SpectrumFoodComponents.WHISPY_TART)));
+	public static final DeferredItem<Item> WHISPY_TART = register("whispy_tart", () -> new WhispyTartItem(IS.of().food(SpectrumFoodComponents.WHISPY_TART)));
 	public static final DeferredItem<Item> PUFF_TART = register("puff_tart", () -> new Item(IS.of().food(SpectrumFoodComponents.PUFF_TART)));
 	
 	public static final DeferredItem<Item> JARAMEL_TRIFLE = register("jaramel_trifle", () -> new Item(IS.of().food(SpectrumFoodComponents.JARAMEL_TRIFLE)));
@@ -413,7 +413,7 @@ public class SpectrumItems {
 	public static final DeferredItem<Item> KOI_SPAWN_EGG = register("koi_spawn_egg", () -> new DeferredSpawnEggItem(SpectrumEntityTypes.KOI, 0xfcdbc7, 0xe3796e, IS.of()));
 	public static final DeferredItem<Item> CRAWFISH_SPAWN_EGG = register("crawfish_spawn_egg", () -> new DeferredSpawnEggItem(SpectrumEntityTypes.CRAWFISH, 0x83b5ae, 0x546787, IS.of()));
 	public static final DeferredItem<Item> BUCKET_OF_KOI = register("bucket_of_koi", () -> new MobBucketItem(SpectrumEntityTypes.KOI.get(), Fluids.WATER, SoundEvents.BUCKET_EMPTY, IS.of(1)));
-	public static final DeferredItem<Item> SILVER_SCALE = register("silver_scale", () -> new Item(IS.of(Rarity.UNCOMMON)));
+	public static final DeferredItem<Item> PRISM_SCALE = register("prism_scale", () -> new CloakedItem(IS.of(Rarity.UNCOMMON), SpectrumAdvancements.REVEAL_PRISM_SCALE, Items.FLINT));
 	
 	// Magical Tools
 	public static final DeferredItem<Item> BAG_OF_HOLDING = register("bag_of_holding", () -> new BagOfHoldingItem(IS.of(1)));
@@ -441,6 +441,7 @@ public class SpectrumItems {
 	public static final DeferredItem<Item> MUSIC_DISC_DISCOVERY = register("music_disc_discovery", () -> new Item(IS.of(1, Rarity.RARE).jukeboxPlayable(SpectrumJukeboxSongs.DISCOVERY)));
 	public static final DeferredItem<Item> MUSIC_DISC_CREDITS = register("music_disc_credits", () -> new Item(IS.of(1, Rarity.RARE).jukeboxPlayable(SpectrumJukeboxSongs.CREDITS)));
 	public static final DeferredItem<Item> MUSIC_DISC_DIVINITY = register("music_disc_divinity", () -> new Item(IS.of(1, Rarity.RARE).jukeboxPlayable(SpectrumJukeboxSongs.DIVINITY)));
+	public static final DeferredItem<Item> MUSIC_DISC_ALRIGHT = register("music_disc_alright", () -> new Item(IS.of(1, Rarity.RARE).jukeboxPlayable(SpectrumJukeboxSongs.IT_LL_BE_ALRIGHT)));
 	
 	// Item Frames
 	public static final DeferredItem<Item> PHANTOM_FRAME = register("phantom_frame", () -> new PhantomFrameItem(SpectrumEntityTypes.PHANTOM_FRAME.get(), IS.of()));
